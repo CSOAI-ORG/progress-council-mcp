@@ -1,4 +1,3 @@
-[![MCP Scorecard: 90/100](https://img.shields.io/badge/proofof.ai-90%2F100-5b21b6)](https://proofof.ai/scorecard/bft-progress-council-mcp.html)
 
 # Bft Progress Council MCP
 mcp-name: io.github.CSOAI-ORG/bft-progress-council-mcp
@@ -48,7 +47,6 @@ npx -y @smithery/cli@latest install bft-progress-council-mcp --client claude
 - **Measurement, not certification.** CSOAI Ltd measures and signs; it does not certify, accredit, or act as a notified body.
 - **MEOK.ai is a shelf / frontend**, not a second Council. Printers and agents must read the live GSPC endpoint — never invent scores, never wrangler a stamp.
 - Prefer honest **UNCHECKABLE** over a fake stamp. This package does **not** certify EU AI Act compliance.
-
 
 ## How MEOK charges
 
@@ -126,8 +124,6 @@ Output: ONE auditor-defensible evidence event mapped to EU AI Act Articles
 
 MIT. By [MEOK AI Labs](https://meok.ai) (CSOAI LTD, UK Companies House
 16939677). Founder: [Nicholas Templeman](mailto:nicholas@meok.ai).
-
-
 
 ## Configuration
 
