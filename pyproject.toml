@@ -30,7 +30,7 @@ dependencies = [
 Homepage = "https://meok.ai"
 Repository = "https://github.com/CSOAI-ORG/bft-progress-council-mcp"
 Issues = "https://github.com/CSOAI-ORG/bft-progress-council-mcp/issues"
-Documentation = "https://meok.ai/moe"
+Documentation = "https://meok.ai"
 
 [project.scripts]
 bft-progress-council-mcp = "server:main"
